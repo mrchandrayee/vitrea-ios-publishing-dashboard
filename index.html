@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080b10"><title>Vitrea Studio — App Publishing Dashboard</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<div class="ambient"><i></i><i></i><i></i><i></i></div>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><span class="brand-mark">V</span><span>vitrea</span><button class="collapse" id="collapse">‹</button></div>
+  <div class="side-actions"><button title="Search" id="searchToggle">⌕</button><button class="plus" id="newAction" title="Create new">＋</button><button title="Apps" data-nav="Apps">▣</button><button title="Releases" data-nav="Releases">↗</button><button title="Reviews" data-nav="Reviews">☆</button><button title="Settings" data-nav="Settings">⚙</button><button title="Appearance" id="themeToggle">☼</button></div>
+  <div class="side-bottom"><span class="avatar">NH</span></div>
+</aside>
+<main class="main">
+<header class="topbar">
+  <div class="top-left"><div class="crumb"><span class="brand-mark small">V</span> vitrea <span class="slash">/</span> <b id="crumb">Studio</b></div></div>
+  <nav class="tabs" id="tabs"><button class="active" data-tab="Overview">Overview</button><button data-tab="Apps">Apps</button><button data-tab="Releases">Releases</button><button data-tab="Reviews">Reviews</button><button data-tab="Audience">Audience</button><button data-tab="Growth">Growth</button><button data-tab="Payouts">Payouts</button><button data-tab="Team">Team</button></nav>
+  <div class="top-right"><button class="icon-btn" id="help">?</button><button class="icon-btn notify" id="notifications">♧<i></i></button><button class="avatar">NH</button></div>
+</header>
+<section class="content">
+  <div class="page-heading"><div><div class="eyebrow" id="sectionEyebrow">STUDIO</div><h1 id="pageTitle">Overview</h1></div><div class="heading-actions"><span class="period">October, month to date⌄</span><button class="primary" id="primaryAction">＋ New release</button></div></div>
+  <div class="metrics" id="metrics"></div>
+  <div id="pageBody"></div>
+</section>
+</main>
+</div>
+<div class="modal-backdrop" id="modalBackdrop"><section class="modal"><button class="modal-close" id="modalClose">×</button><div class="eyebrow">VITREA STUDIO</div><h2 id="modalTitle">Create a release</h2><p id="modalDesc">Prepare a build for review.</p><form id="modalForm"><label id="modalLabel">Release name<input id="modalInput" required placeholder="Version 2.4.0"></label><div class="modal-actions"><button type="button" class="quiet" id="modalCancel">Cancel</button><button class="primary" type="submit">Continue ↗</button></div></form></section></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script></body></html>
